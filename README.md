@@ -82,12 +82,12 @@ The spend-ranking query uses the SQL `RANK()` window function.
 
 ## Data and Limitations
 
--The datasets contain synthetic data and do not represent real customers or banking activity.
--The generated values and spending thresholds are demonstration examples, not validated banking rules.
--The notebook uses generated medium-sized datasets, while the repository includes prepared CSV files under Data/.
--The MySQL script contains a Windows-specific file-import path that must be adjusted for the local environment.
--Re-running the notebook does not automatically replace the prepared CSV files.
--This project demonstrates an analytical workflow rather than a production banking recommendation system.
+- The datasets contain synthetic data and do not represent real customers or banking activity.
+- The generated values and spending thresholds are demonstration examples, not validated banking rules.
+- The notebook uses generated medium-sized datasets, while the repository includes prepared CSV files under Data/.
+- The MySQL script contains a Windows-specific file-import path that must be adjusted for the local environment.
+- Re-running the notebook does not automatically replace the prepared CSV files.
+- This project demonstrates an analytical workflow rather than a production banking recommendation system.
 
 ## Project Files
 
